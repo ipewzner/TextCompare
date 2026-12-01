@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Compare — Free Online Diff Checker</title>
+    <meta name="description" content="Compare two texts side-by-side instantly. 100% private, fast, client-side text diff tool.">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    
+    <!-- Clean Canonical URL (replace with your actual GitHub Pages or custom domain URL) -->
+    <link rel="canonical" href="https://textcompare.app/">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Text Compare</h1>
+        <p class="subtitle">Compare two texts instantly — 100% private, client-side only</p>
+    </header>
+
+    <!-- Future Ad Slot: Top Banner (remove 'ad-hidden' class when ready) -->
+    <div id="ad-top-banner" class="ad-slot ad-hidden">
+        <!-- Paste AdSense or ad network script here -->
+        <span>Top Ad Banner Placeholder (728x90)</span>
+    </div>
+
+    <main class="container">
+        <!-- Control Toolbar -->
+        <div class="toolbar">
+            <button id="btn-compare" class="btn-primary">Compare Texts</button>
+            <button id="btn-swap" class="btn-secondary">Swap Sides</button>
+            <button id="btn-sample" class="btn-secondary">Load Sample</button>
+            <button id="btn-clear" class="btn-danger">Clear All</button>
+
+            <div class="options-group">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="opt-ignore-case"> Ignore Case
+                </label>
+                <label class="checkbox-label">
+                    <input type="checkbox" id="opt-trim-spaces"> Trim Spaces
+                </label>
+                <div class="view-toggle">
+                    <button id="view-split" class="active">Split View</button>
+                    <button id="view-unified">Unified View</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Text Inputs -->
+        <div class="inputs-grid">
+            <div class="input-box">
+                <div class="input-header">
+                    <span>Original Text</span>
+                    <span id="count-left">0 lines | 0 chars</span>
+                </div>
+                <textarea id="text-left" dir="auto" placeholder="Paste your original text here..."></textarea>
+            </div>
+
+            <div class="input-box">
+                <div class="input-header">
+                    <span>Modified Text</span>
+                    <span id="count-right">0 lines | 0 chars</span>
+                </div>
+                <textarea id="text-right" dir="auto" placeholder="Paste your modified text here..."></textarea>
+            </div>
+        </div>
+
+        <!-- Diff Results Output -->
+        <section id="results-section" class="results-section">
+            <div class="stats-bar">
+                <div><strong>Comparison Results:</strong></div>
+                <div class="stats-badges">
+                    <span class="badge badge-add" id="stat-added">+0 Added</span>
+                    <span class="badge badge-rem" id="stat-removed">-0 Removed</span>
+                    <span class="badge badge-same" id="stat-unchanged">0 Unchanged</span>
+                </div>
+            </div>
+            <div id="diff-output" class="diff-container"></div>
+        </section>
+    </main>
+
+    <!-- Future Ad Slot: Bottom Banner (remove 'ad-hidden' class when ready) -->
+    <div id="ad-bottom-banner" class="ad-slot ad-hidden">
+        <!-- Paste AdSense or ad network script here -->
+        <span>Bottom Ad Banner Placeholder (728x90)</span>
+    </div>
+
+    <footer>
+        Runs entirely in your browser • No data is ever sent to a server
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

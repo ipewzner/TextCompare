@@ -1,0 +1,22 @@
+Deployment (GitHub Pages)
+Push all files to the main branch of your GitHub repository.
+
+Go to Settings → Pages in your repository.
+
+Under Build and deployment, set Source to Deploy from a branch.
+
+Select the main branch and the / (root) folder, then click Save.
+
+Your site will be live within a minute at https://<your-username>.github.io/<repo-name>/.
+
+Enabling Ads in the Future
+Two hidden ad containers (#ad-top-banner and #ad-bottom-banner) are included in index.html. To activate them:
+
+Open index.html.
+
+Remove the ad-hidden class from the desired ad slot <div>.
+
+Paste your ad network snippet inside the container.
+
+License
+MIT License — feel free to use, modify, and distribute.

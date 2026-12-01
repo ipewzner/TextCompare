@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Uncomment and update the line below once you add a sitemap.xml
+# Sitemap: https://your-username.github.io/your-repo-name/sitemap.xml
